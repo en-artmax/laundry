@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # laundry
 
 A new Flutter project.
@@ -14,3 +15,6 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# laundry
+>>>>>>> 837d9630ce971ac589621e7b08992b55a2d1f63a
